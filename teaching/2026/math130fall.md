@@ -38,6 +38,8 @@ Announcements
 Homework
 --------
 
+* Week 13 *Due Tuesday 12/8*: Section 3.3 Exercises 1–6, Section 3.4 Exercises 1–6.
+
 * Week 12 *Due Tuesday 12/1*: Section 3.2 Exercises 1–6.
 
 * Week 11 *Due Tuesday 11/24*: Section 3.1 Exercises 1–6.

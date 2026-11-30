@@ -10,6 +10,10 @@ permalink: /teaching/2026/math195fall/
 Announcements
 -------------
 
+* (12/3) [Here]({{ page.url }}ws12.03.pdf) is today's worksheet about polar coordinates.
+
+* (12/1) [Here]({{ page.url }}ws12.01.pdf) is today's worksheet about rational functions.
+
 * (11/24) [Here]({{ page.url }}ws11.24.pdf) is today's worksheet about polynomials.
 
 * (11/13) Remember that midterm 2 is next November, 19! You can find a study guide [here]({{ page.url }}sg2.pdf).
@@ -56,6 +60,8 @@ Homework
 --------
 
 Problems from the textbook are those given as from Section *N*.*X*.
+
+* Week 13 *Due Tuesday 12/8.* 12/1 worksheet graphing exercises #1–5, inequality exercises #1–4; Section 3.7 #4, 5, 12, 14, 16, 49, 50; 12/3 worksheet conversion exercises #1–5; Section 8.3 #4, 5, 6, 7, 11, 12, 16, 17, 22, 25; Section 8.4 #44, 46, 47, 48, 52 (copy your graph onto paper, it doesn't have to be precise).
 
 * Week 12 *Due Tuesday 12/1.* 11/24 worksheet graphing exercises #1–10, inequality exercises #1–7; Section 3.3 #12, 14, 21, 23; Section 3.4 #32, 36, 42, 45.
 
@@ -130,9 +136,9 @@ The schedule below is tentative; we might have small adjustments in the dates. F
 
     * Week 12: Polynomials (3.4)
 
-    * Week 13: Rational functions (3.7)
+    * Week 13: Rational functions, polar coordinates (3.7, 8.3, 8.4)
 	
-    * Week 14: Series, review for final
+    * Week 14: Parametric functions (8.6, 8.7), review for final
 	
 Important dates:
 
