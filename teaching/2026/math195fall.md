@@ -10,6 +10,8 @@ permalink: /teaching/2026/math195fall/
 Announcements
 -------------
 
+* (12/8) [Here]({{ page.url }}ws12.03.pdf) is today's worksheet about vector-valued functions.
+
 * (12/3) [Here]({{ page.url }}ws12.03.pdf) is today's worksheet about polar coordinates.
 
 * (12/1) [Here]({{ page.url }}ws12.01.pdf) is today's worksheet about rational functions.
@@ -60,6 +62,8 @@ Homework
 --------
 
 Problems from the textbook are those given as from Section *N*.*X*.
+
+* Week 14 *Due Thursday 12/10.* 12/8 worksheet practice exercises #1–10.
 
 * Week 13 *Due Tuesday 12/8.* 12/1 worksheet graphing exercises #1–5, inequality exercises #1–4; Section 3.7 #4, 5, 12, 14, 16, 49, 50; 12/3 worksheet conversion exercises #1–5; Section 8.3 #4, 5, 6, 7, 11, 12, 16, 17, 22, 25; Section 8.4 #44, 46, 47, 48, 52 (copy your graph onto paper, it doesn't have to be precise).
 

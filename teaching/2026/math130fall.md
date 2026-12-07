@@ -38,6 +38,8 @@ Announcements
 Homework
 --------
 
+* Week 14 *No homework. Study for the exam instead!*
+
 * Week 13 *Due Tuesday 12/8*: Section 3.3 Exercises 1–6, Section 3.4 Exercises 1–4, 6 (don't do Section 3.4 Exercise 5).
 
 * Week 12 *Due Tuesday 12/1*: Section 3.2 Exercises 1–6.
