@@ -11,6 +11,10 @@ booklink: /books/reasoning
 Announcements
 -------------
 
+* (12/10) **The final is Tuesday, Decemeber 22nd at 10:30am in our usual classroom.** There will be two virtual office hour sessions for questions about the final: Thursday 12/17 at 12–1 and Monday 12/21 at 1–2.
+
+* (12/8) Exam 3 is on Thursday, Decemeber 10th.
+
 * (10/29) [Here]({{ page.url }}ws10-29.pdf) is today's worksheet.
 
 * (10/22) [Here]({{ page.url }}ws10-22.pdf) is today's worksheet.
