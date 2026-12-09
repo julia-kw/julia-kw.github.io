@@ -10,9 +10,11 @@ permalink: /teaching/2026/math195fall/
 Announcements
 -------------
 
+* (12/10) You can find a study guide for the final [here]({{ page.url }}sgf.pdf).
+
 * (12/10) **The final is Tuesday, Decemeber 22nd at 1pm in our usual classroom.** There will be two virtual office hour sessions for questions about the final: Thursday 12/17 at 1–12 and Monday 12/21 at 12–1.
 
-* (12/8) [Here]({{ page.url }}ws12.03.pdf) is today's worksheet about vector-valued functions.
+* (12/8) [Here]({{ page.url }}ws12.08.pdf) is today's worksheet about vector-valued functions.
 
 * (12/3) [Here]({{ page.url }}ws12.03.pdf) is today's worksheet about polar coordinates.
 
